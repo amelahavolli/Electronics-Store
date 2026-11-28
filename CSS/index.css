@@ -74,3 +74,9 @@ body {
 .menu-button:hover {
   background: #8620e8;
 }
+.footer{
+  background-color: #130d20;
+  border-top: 1px solid #7a1fd1;
+  text-align: center;
+  padding: 20px;
+}
