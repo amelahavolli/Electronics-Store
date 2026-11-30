@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/CSS/index.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header class="NavBar">
+      <div class="logo">
+        <img src="/FOTO/Logo.png" alt="M&A Logo" />
+        <h2>Electronics</h2>
+      </div>
+
+      <nav class="menu">
+        <ul class="menu-links">
+          <li><a href="index.html">HomePage</a></li>
+          <li><a href="Categories.html">Categories</a></li>
+          <li><a href="AboutUs.html">About Us</a></li>
+          <li><a href="Contact.html">Contact</a></li>
+        </ul>
+        <a href="login.html" class="menu-button">Login</a>
+      </nav>
+    </header>
+    <main class="ct-main">
+      <div class="ct-flex">
+        
+        <aside class="ct-left">
+          <h1 class="ct-heading">Contact Info</h1>
+
+          <div class="ct-panel">
+            <div class="ct-row">
+              <span class="ct-ico">🌐</span>
+              <div>
+                <h3 class="ct-row-title">Website</h3>
+                <p class="ct-row-text">maelectronics.com</p>
+              </div>
+            </div>
+
+            <div class="ct-row">
+              <span class="ct-ico">✉️</span>
+              <div>
+                <h3 class="ct-row-title">Email</h3>
+                <p class="ct-row-text">info@maelectronics.com</p>
+              </div>
+            </div>
+
+            <div class="ct-row">
+              <span class="ct-ico">📞</span>
+              <div>
+                <h3 class="ct-row-title">Phone</h3>
+                <p class="ct-row-text">+383 44 000 000</p>
+              </div>
+            </div>
+
+            <div class="ct-row">
+              <span class="ct-ico">📍</span>
+              <div>
+                <h3 class="ct-row-title">Location</h3>
+                <p class="ct-row-text">Podujevë, Kosovë</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+       
+        <section class="ct-right">
+          <h1 class="ct-heading">Contact Us</h1>
+
+          <form class="ct-panel ct-form" action="#">
+            <label class="ct-label" for="ct-name">Name</label>
+            <input
+              class="ct-input"
+              type="text"
+              id="ct-name"
+              placeholder="Your Name"
+              required
+            />
+
+            <label class="ct-label" for="ct-email">Email</label>
+            <input
+              class="ct-input"
+              type="email"
+              id="ct-email"
+              placeholder="name@email.com"
+              required
+            />
+
+            <label class="ct-label" for="ct-msg">Message</label>
+            <textarea
+              class="ct-input"
+              id="ct-msg"
+              rows="6"
+              placeholder="Type..."
+              required
+            ></textarea>
+
+            <button class="ct-send" type="submit">Send</button>
+          </form>
+        </section>
+      </div>
+    </main>
+    <footer class="footer">
+      <p>&copy; 2026 M&A Electronics. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
