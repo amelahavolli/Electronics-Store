@@ -1,0 +1,219 @@
+body {
+  margin: 0;
+  background: #0b0016;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+/*NavBar*/
+.NavBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 32px;
+  background: #130c20;
+  border-bottom: 1px solid #7e22ce;
+  position: sticky;
+}
+.logo {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+}
+.logo img {
+  height: 100px;
+  width: auto;
+  display: block;
+}
+.logo h2 {
+  margin: 0;
+  font-size: 16px;
+  color: #a249c9;
+  padding-bottom: 5px;
+  padding-top: 8px;
+}
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.menu-links {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.menu-links a {
+  color: #c9c4d4;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: bold;
+}
+.menu-links a:hover {
+  color: #b366ff;
+}
+.menu-button {
+  background: #9d35ff;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.menu-button:hover {
+  background: #8620e8;
+}
+.cat-hyrja {
+  text-align: center;
+  padding: 50px 20px 30px 20px;
+}
+
+.cat-hyrja h2 {
+  font-size: 36px;
+  color: #b388ff;
+  margin-bottom: 10px;
+}
+.cat-kartat {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 20px 40px 60px 40px;
+}
+
+.cat-karta {
+  width: 280px;
+  background: linear-gradient(135deg, #14101f, #3b1d6e);
+  border: 1px solid #4a2f7a;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+}
+
+.cat-karta img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.cat-karta h3 {
+  color: #b388ff;
+  margin-bottom: 8px;
+}
+
+.cat-karta p {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* Butoni */
+.cat-buton {
+  display: inline-block;
+  background-color: #7c4dff;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+.cat-buton:hover {
+  background-color: #9b72ff;
+}
+
+.footer {
+  background-color: #130d20;
+  border-top: 1px solid #7a1fd1;
+  text-align: center;
+  padding: 20px;
+}
+
+/* ===== Laptop i vogël / Tablet horizontal (deri në 992px) ===== */
+@media (max-width: 992px) {
+  .NavBar {
+    padding: 15px 30px;
+  }
+
+  .cat-kartat {
+    gap: 20px;
+  }
+
+  .cat-karta {
+    width: 45%; /* 2 karta në rresht */
+  }
+}
+
+/* ===== Tablet vertikal (deri në 768px) ===== */
+@media (max-width: 768px) {
+  .NavBar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 20px;
+  }
+
+  .menu {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .menu-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 0;
+  }
+
+  .cat-hyrja h2 {
+    font-size: 26px;
+  }
+
+  .cat-hyrja p {
+    font-size: 15px;
+  }
+
+  .cat-karta {
+    width: 70%; /* kartat më të gjera */
+  }
+}
+
+/* ===== Telefon (deri në 480px) ===== */
+@media (max-width: 480px) {
+  .NavBar {
+    padding: 10px;
+  }
+
+  .logo img {
+    width: 40px;
+  }
+
+  .cat-main {
+    padding: 15px 10px;
+  }
+
+  .cat-kartat {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cat-karta {
+    width: 100%; /* 1 kartë në rresht */
+  }
+
+  .cat-karta img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .cat-buton {
+    display: block;
+    text-align: center;
+  }
+
+  .footer p {
+    font-size: 13px;
+  }
+}
