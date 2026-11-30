@@ -65,6 +65,60 @@ body {
 .menu-button:hover {
   background: #8620e8;
 }
+/*Slider-i ne HomePage*/
+.move {
+  overflow: hidden;
+  padding: 10px 0;
+}
+
+.move-track {
+  display: flex;
+  width: max-content;
+  animation: leviz 30s linear infinite;
+}
+
+.move:hover .move-track {
+  animation-play-state: paused;
+}
+
+.item {
+  position: relative;
+  box-sizing: border-box;
+  width: 280px;
+  margin-right: 20px;
+  padding: 20px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #14101f, #3b1d6e);
+  color: #fff;
+  text-align: center;
+}
+
+.item img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+}
+
+.item h3 { font-size: 1.1rem; margin: 12px 0 6px; }
+.item p { color: #d9d2ea; margin: 0; }
+.item del { opacity: 0.7; margin-right: 8px; }
+.item strong { color: #facc15; font-size: 1.3rem; }
+
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  background: #facc15;
+  color: #111;
+  font-weight: bold;
+}
+
+@keyframes leviz {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
 /*HomePage*/
 .section {
   padding: 40px 32px;
