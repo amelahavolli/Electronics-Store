@@ -142,6 +142,9 @@ body {
   flex-direction: column;
   gap: 24px;
 }
+h2 {
+  color: #d99df3;
+}
 .section-narrow {
   max-width: 480px;
   width: 100%;
@@ -154,7 +157,7 @@ body {
 }
 .card {
   flex: 1 1 220px;
-  background-color: #1a1028;
+  background: linear-gradient(135deg, #14101f, #3b1d6e);
   border: 1px solid #2c1a45;
   border-radius: 10px;
   padding: 20px;
