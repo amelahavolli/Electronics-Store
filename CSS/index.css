@@ -143,7 +143,8 @@ body {
   gap: 24px;
 }
 h2 {
-  color: #d99df3;
+  color: #f7f6f8;
+  font-size: 30px;
 }
 .section-narrow {
   max-width: 480px;
@@ -178,6 +179,47 @@ h2 {
   font-weight: bold;
   margin-top: auto;
 }
+.purple-line {
+  width: 90%;           
+  height: 1px;           
+  margin: 30px auto;   
+  border: none;  
+  background: linear-gradient(to right, #7e22ce, #9d35ff);        
+}
+/* Sfondi i seksionit */
+.help-section {
+  padding: 40px;
+  border-radius: 16px;
+/*  background: linear-gradient(120deg, #0f0b1a, #3b1d66);*/
+}
+
+/* Titulli */
+.help-section h2 {
+  margin: 0 0 30px;
+  color: white;
+}
+
+/* Rreshtimi i kutive */
+.help-options {
+  display: flex;
+  flex-wrap: wrap;   /* kalojnë në rresht të ri kur s'ka vend */
+  gap: 16px;         /* hapësira mes kutive */
+}
+
+/* Kutitë */
+.help-options a {
+  padding: 20px;
+  border-radius: 10px;
+  background: white;
+  background: linear-gradient(120deg, #0f0b1a, #3b1d66);
+  color: #f9f9fb;
+  font-weight: bold;
+  text-decoration: none;   /* heq vijën poshtë tekstit */
+  transition: 0.3s;        /* ndryshim i butë */
+}
+
+/* Kur vendos mausin mbi kuti */
+
 
 /*Footer*/
 .footer {
