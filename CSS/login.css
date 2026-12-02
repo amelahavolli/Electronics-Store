@@ -100,6 +100,7 @@ body {
   font-size: 20px;
   outline: none;
 }
+
 .form .input::placeholder {
   color: #757575;
 }
@@ -144,6 +145,24 @@ body {
 }
 .form-note a:hover {
   text-decoration: underline;
+}
+.pw-field {
+  position: relative;
+}
+
+.pw-field .input {
+  padding-right: 50px;
+}
+
+#eyeicon {
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  filter: invert(1); /* hiqe nëse ikona duket mirë pa të */
 }
 .footer {
   background-color: #130d20;
