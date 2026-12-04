@@ -162,7 +162,6 @@ body {
   width: 24px;
   height: 24px;
   cursor: pointer;
-  filter: invert(1); /* hiqe nëse ikona duket mirë pa të */
 }
 .footer {
   background-color: #130d20;

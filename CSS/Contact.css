@@ -121,7 +121,7 @@ body {
   margin: 0 0 20px 0;
 }
 
-/*Kutitë (të njëjtat përmasa)*/
+
 .ct-panel {
   width: 420px;
   height: 400px;
@@ -131,7 +131,7 @@ body {
   border-radius: 14px;
 }
 
-/*Info (majtas)*/
+
 .ct-left .ct-panel {
   display: flex;
   flex-direction: column;
@@ -164,7 +164,7 @@ body {
   color: #cfc4dc;
 }
 
-/*Forma (djathtas)*/
+
 .ct-form {
   display: flex;
   flex-direction: column;

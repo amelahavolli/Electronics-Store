@@ -131,7 +131,7 @@ body {
   padding: 20px;
 }
 
-/* ===== Laptop i vogël / Tablet horizontal (deri në 992px) ===== */
+
 @media (max-width: 992px) {
   .NavBar {
     padding: 15px 30px;
@@ -142,11 +142,11 @@ body {
   }
 
   .cat-karta {
-    width: 45%; /* 2 karta në rresht */
+    width: 45%; 
   }
 }
 
-/* ===== Tablet vertikal (deri në 768px) ===== */
+
 @media (max-width: 768px) {
   .NavBar {
     flex-direction: column;
@@ -176,11 +176,11 @@ body {
   }
 
   .cat-karta {
-    width: 70%; /* kartat më të gjera */
+    width: 70%; 
   }
 }
 
-/* ===== Telefon (deri në 480px) ===== */
+ 
 @media (max-width: 480px) {
   .NavBar {
     padding: 10px;
@@ -200,7 +200,7 @@ body {
   }
 
   .cat-karta {
-    width: 100%; /* 1 kartë në rresht */
+    width: 100%; 
   }
 
   .cat-karta img {
