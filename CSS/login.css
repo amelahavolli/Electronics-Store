@@ -163,6 +163,19 @@ body {
   height: 24px;
   cursor: pointer;
 }
+.gabim {
+  color: #ffa26b;
+  font-size: 0.85rem;
+  display: block;
+  margin-top: -8px;
+}
+
+#sukses {
+  color: #4cd964;
+  font-weight: 600;
+  margin: 0;
+  text-align: center;
+}
 .footer {
   background-color: #130d20;
   border-top: 1px solid #7a1fd1;

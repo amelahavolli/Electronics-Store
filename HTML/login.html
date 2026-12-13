@@ -9,7 +9,7 @@
   <body>
     <header class="NavBar">
       <div class="logo">
-        <img src="/FOTO/Logo.png" alt="M&A Logo" />
+        <img src="../FOTO/Logo.png" alt="M&A Logo" />
         <h2>Electronics</h2>
       </div>
 
@@ -27,7 +27,7 @@
       <br />
       <section class="section section-narrow">
         <h1>Login</h1>
-        <form class="form" action="#">
+        <form class="form" id="forma-login" action="#" novalidate>
           <label for="email">Email</label>
           <input
             class="input"
@@ -36,6 +36,8 @@
             placeholder="name@email.com"
             required
           />
+          <small class="gabim" id="gabim-email"></small>
+
           <label for="password">Password</label>
           <div class="pw-field">
             <input
@@ -47,6 +49,8 @@
             />
             <img src="../FOTO/eye-slash.png" id="eyeicon" />
           </div>
+          <small class="gabim" id="gabim-password"></small>
+
           <label class="form-inline"
             ><input type="checkbox" /> Remember me</label
           >
@@ -55,6 +59,7 @@
             Don't have an account?
             <a href="register.html">Sign Up</a>
           </p>
+          <p id="sukses"></p>
         </form>
       </section>
     </main>
@@ -62,5 +67,6 @@
       <p>&copy; 2026 M&A Electronics. All rights reserved.</p>
     </footer>
     <script src="../JAVASCRIPT/password.js"></script>
+    <script src="../JAVASCRIPT/loginvalidimi.js"></script>
   </body>
 </html>

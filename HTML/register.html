@@ -9,7 +9,7 @@
   <body>
     <header class="NavBar">
       <div class="logo">
-        <img src="/FOTO/Logo.png" alt="M&A Logo" />
+        <img src="../FOTO/Logo.png" alt="M&A Logo" />
         <h2>Electronics</h2>
       </div>
 
@@ -26,7 +26,7 @@
     <main>
       <section class="section section-narrow">
         <h1>Create Account</h1>
-        <form class="form" action="#">
+        <form class="form" id="forma" action="#" novalidate>
           <label for="fullname">Username</label>
           <input
             type="text"
@@ -34,6 +34,8 @@
             placeholder="Choose a username"
             required
           />
+          <small class="gabim" id="gabim-username"></small>
+
           <label for="email">Email</label>
           <input
             type="email"
@@ -41,6 +43,8 @@
             placeholder="name@email.com"
             required
           />
+          <small class="gabim" id="gabim-email"></small>
+
           <label for="password">Password</label>
           <div class="pw-field">
             <input
@@ -51,6 +55,7 @@
             />
             <img src="../FOTO/eye-slash.png" id="eyeicon" />
           </div>
+          <small class="gabim" id="gabim-password"></small>
 
           <label for="confirm">Confirm Password</label>
           <div class="pw-field">
@@ -63,36 +68,48 @@
             />
             <img src="../FOTO/eye-slash.png" id="eyeicon2" />
           </div>
+          <small class="gabim" id="gabim-confirm"></small>
+
           <label for="country">Country</label>
-          <select id="country">
-            <option>Kosovo</option>
-            <option>Albania</option>
-            <option>North Macedonia</option>
-            <option>Else</option>
+          <select id="country" required>
+            <option value="">Select country</option>
+            <option value="ks">Kosovo</option>
+            <option value="al">Albania</option>
+            <option value="mk">North Macedonia</option>
+            <option value="else">Else</option>
           </select>
+          <small class="gabim" id="gabim-shteti"></small>
+
           <fieldset>
             <legend>Gender</legend>
             <label class="form-inline"
-              ><input type="radio" name="gender" checked /> Male</label
+              ><input type="radio" name="gender" value="male" /> Male</label
             >
             <label class="form-inline"
-              ><input type="radio" name="gender" /> Female</label
+              ><input type="radio" name="gender" value="female" /> Female</label
             >
+            <br />
+            <small class="gabim" id="gabim-gjinia"></small>
           </fieldset>
+
           <label class="form-inline"
-            ><input type="checkbox" required /> I agree to the Terms&Conditions
-            of use</label
+            ><input type="checkbox" id="terms" required /> I agree to the
+            Terms&Conditions of use</label
           >
+          <small class="gabim" id="gabim-terms"></small>
+
           <button type="submit" class="btn">Sign Up</button>
           <p class="form-note">
             Have an account? <a href="login.html">Login</a>
           </p>
+          <p id="sukses"></p>
         </form>
       </section>
     </main>
     <footer class="footer">
       <p>&copy; 2026 MA Electronics. All rights reserved.</p>
     </footer>
-    <script src="/JAVASCRIPT/passregister.js"></script>
+    <script src="../JAVASCRIPT/passregister.js"></script>
+    <script src="../JAVASCRIPT/validimi.js"></script>
   </body>
 </html>
